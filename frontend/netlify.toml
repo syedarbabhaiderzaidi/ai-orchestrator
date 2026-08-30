@@ -1,0 +1,10 @@
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "dist"
+
+# Set this in Netlify's dashboard (Site settings -> Environment variables),
+# pointing at wherever the backend is actually running (Render, Fly.io, a
+# VPS, etc). Netlify itself cannot host the backend - see README.
+[build.environment]
+  VITE_API_URL = "https://your-backend-host.example.com"
